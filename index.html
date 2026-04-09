@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Переход к дашборду…</title>
+
+  <!-- Яндекс.Метрика -->
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0];
+      k.async=1;k.src=r;a.parentNode.insertBefore(k,a)
+    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(108411863, "init", {
+      clickmap:true,
+      trackLinks:true,
+      accurateTrackBounce:true
+    });
+  </script>
+  <noscript>
+    <div><img src="https://mc.yandex.ru/watch/108411863" style="position:absolute; left:-9999px;" alt="" /></div>
+  </noscript>
+  <!-- /Яндекс.Метрика -->
+
+  <style>
+    body { font: 16px/1.4 system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 40px; }
+    .box { max-width: 680px; }
+    a { word-break: break-all; }
+    button { padding: 10px 14px; border-radius: 10px; border: 1px solid #ddd; background: #fff; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>Открываю дашборд…</h2>
+    <p>Если переход не произошёл автоматически, нажмите кнопку:</p>
+    <p><button id="go">Перейти к дашборду</button></p>
+    <p><a id="link" href="https://datalens.ru/k5w7jfzbwphk4">https://datalens.ru/k5w7jfzbwphk4</a></p>
+  </div>
+
+  <script>
+    const url = "https://datalens.ru/k5w7jfzbwphk4";
+    const go = () => { window.location.replace(url); };
+
+    document.getElementById("go").addEventListener("click", () => {
+      try { ym(108411863, "reachGoal", "open_dashboard"); } catch(e) {}
+      go();
+    });
+
+    // Даем Метрике ~700мс, потом редиректим в этой же вкладке
+    setTimeout(go, 700);
+  </script>
+</body>
+</html>
